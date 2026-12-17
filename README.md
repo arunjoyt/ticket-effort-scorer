@@ -16,3 +16,7 @@ The specification is approved. No code exists yet.
 ## Data
 
 All tickets in this project are synthetic. All names, companies and details are invented.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
